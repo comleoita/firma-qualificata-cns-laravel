@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.exe binary
+*.ps1 text eol=crlf
+/.github export-ignore
+/docs export-ignore
+/programma export-ignore
+/prove export-ignore
+/tests export-ignore
+/phpunit.xml export-ignore
