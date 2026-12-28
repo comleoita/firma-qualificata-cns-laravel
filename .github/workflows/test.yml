@@ -19,8 +19,8 @@ jobs:
       - uses: shivammathur/setup-php@v2
         with:
           php-version: ${{ matrix.php }}
-          extensions: openssl, mbstring, zlib, pdo_sqlite
+          extensions: curl, fileinfo, mbstring, openssl, pdo_sqlite, zip, zlib
           coverage: none
       - run: composer require "laravel/framework:${{ matrix.laravel }}" --no-interaction --no-update
       - run: composer update --no-interaction --prefer-dist
-      - run: vendor/bin/phpunit
+      - run: php vendor/bin/phpunit
