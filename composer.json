@@ -1,10 +1,10 @@
 {
-    "name": "comleoita/firma-tessera",
+    "name": "comleoita/firma-qualificata-cns-laravel",
     "description": "Firma elettronica qualificata con la propria tessera (CNS e simili) per applicazioni Laravel: PAdES e CAdES, senza servizi a pagamento",
     "keywords": ["laravel", "firma digitale", "firma elettronica qualificata", "cns", "smart card", "pades", "cades", "p7m", "agid", "eidas"],
     "type": "library",
-    "license": "AGPL-3.0-or-later",
-    "homepage": "https://github.com/comleoita/firma-tessera",
+    "license": "MIT",
+    "homepage": "https://github.com/comleoita/firma-qualificata-cns-laravel",
     "authors": [{ "name": "comleoita", "homepage": "https://github.com/comleoita" }],
     "require": {
         "php": "^8.3",

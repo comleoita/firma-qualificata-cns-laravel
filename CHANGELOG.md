@@ -4,7 +4,7 @@ Il formato segue [Keep a Changelog](https://keepachangelog.com/it-IT/1.1.0/), le
 
 ## [Non pubblicato]
 
-Prima versione, nata dal [registro elettronico](https://github.com/comleoita/registro_elettronico) e resa indipendente.
+Prima versione, nata dal [registro elettronico](https://github.com/comleoita/registro_elettronico) e resa indipendente. Il registro è AGPL v3, questo progetto è MIT.
 
 ### Aggiunto
 

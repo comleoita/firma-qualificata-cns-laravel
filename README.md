@@ -20,8 +20,11 @@ Chi firma preme un pulsante sul sito, si apre un piccolo programma per Windows, 
 
 ## Installazione
 
+Il pacchetto non è ancora su Packagist: prima si indica a Composer dove trovarlo.
+
 ```bash
-composer require comleoita/firma-tessera
+composer config repositories.firma-tessera vcs https://github.com/comleoita/firma-qualificata-cns-laravel
+composer require comleoita/firma-qualificata-cns-laravel:dev-main
 php artisan migrate
 ```
 
@@ -183,4 +186,4 @@ Le modifiche sono in [CHANGELOG.md](CHANGELOG.md).
 
 ## Licenza
 
-[AGPL v3](LICENSE) o successive. Chi usa una versione modificata in un servizio in rete deve offrirne il sorgente agli utenti.
+[MIT](LICENSE): si può usare, modificare e distribuire liberamente, anche in software a pagamento, conservando la nota di copyright. Il software è fornito senza garanzie.

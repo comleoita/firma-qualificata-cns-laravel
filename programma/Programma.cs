@@ -1,4 +1,4 @@
-// Firma dei documenti di un sito con la propria tessera. Licenza AGPL v3 o successive.
+// Firma dei documenti di un sito con la propria tessera. Licenza MIT.
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
