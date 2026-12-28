@@ -1,0 +1,25 @@
+name: Test
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest]
+        php: ['8.3', '8.4', '8.5']
+        laravel: ['^12.0', '^13.0']
+        include:
+          - { os: windows-latest, php: '8.4', laravel: '^13.0' }
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: openssl, mbstring, zlib, pdo_sqlite
+          coverage: none
+      - run: composer require "laravel/framework:${{ matrix.laravel }}" --no-interaction --no-update
+      - run: composer update --no-interaction --prefer-dist
+      - run: vendor/bin/phpunit
