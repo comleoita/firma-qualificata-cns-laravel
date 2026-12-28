@@ -160,7 +160,7 @@ Il comando crea un certificato finto e spiega come metterlo in Windows e come to
 | Installazione del programma dal browser, con apertura del collegamento | Provato il programma lanciato con il collegamento, non il passaggio dal browser |
 | Verifica con strumenti ufficiali (DSS della Commissione europea, software dei certificatori) e Adobe Acrobat | Da fare. I PDF di prova risultano integri per pyHanko, anche con due firme |
 | Revoca con certificatori veri | Provata con risposte costruite nei test |
-| Server Linux, PHP 8.3, 8.4 e 8.5 | Lo sviluppo è avvenuto su Windows con PHP 8.6 |
+| Server Linux | I test automatici passano con PHP 8.3, 8.4 e 8.5 e con Laravel 12 e 13; manca un uso vero su un server |
 | macOS e Linux per chi firma | Il programma non c'è: si può caricare un file firmato altrove |
 
 Altri limiti:
